@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>senxwl help - Решаем проблемы в отношениях</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-cog"></i>
+                <span>senxwl help</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Главная</a>
+                <a href="#categories" class="nav-link">Категории</a>
+                <a href="#about" class="nav-link">О проекте</a>
+            </div>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+        <div class="mobile-menu">
+            <div class="mobile-menu-content">
+                <a href="#home" class="mobile-nav-link active">Главная</a>
+                <a href="#categories" class="mobile-nav-link">Категории</a>
+                <a href="#about" class="mobile-nav-link">О проекте</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">senxwl help</h1>
+                <p class="hero-subtitle">Привет! Я нашел интересные истории о проблемах в отношениях в интернете и хочу поделиться своими решениями. Здесь я расскажу о том, что меня заинтересовало, и как я бы это решил.</p>
+                <button class="cta-button" onclick="scrollToCategories()">
+                    <i class="fas fa-arrow-down"></i>
+                    Посмотреть мои истории
+                </button>
+            </div>
+        </section>
+
+        <section id="categories" class="categories">
+            <div class="container">
+                <h2 class="section-title">Интересные истории и мои решения</h2>
+                <div class="categories-grid">
+                    <div class="category-card" data-category="communication">
+                        <div class="category-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Проблемы с общением</h3>
+                        <p>Наткнулся на историю: пара постоянно ссорилась, хотя думала, что много общается. Оказалось, дело было в том, как они говорили друг с другом. Вот мое решение...</p>
+                        <div class="category-stats">
+                            <span><i class="fas fa-eye"></i> Читать историю</span>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="trust">
+                        <div class="category-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Потеря доверия</h3>
+                        <p>Прочитал историю о том, как после измены человек не мог доверять никому. Потребовались месяцы, чтобы научиться снова открываться. Вот как я бы это решил...</p>
+                        <div class="category-stats">
+                            <span><i class="fas fa-eye"></i> Читать историю</span>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="intimacy">
+                        <div class="category-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Потеря близости</h3>
+                        <p>Увидел историю: пара стала как соседи по комнате. Романтика исчезла, и они не знали, как её вернуть. Вот что я бы предложил...</p>
+                        <div class="category-stats">
+                            <span><i class="fas fa-eye"></i> Читать историю</span>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="conflicts">
+                        <div class="category-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Постоянные ссоры</h3>
+                        <p>Нашел историю: пара ругалась из-за каждой мелочи. Думали, что это конец, но нашли способ превратить конфликты в диалог. Вот мой подход...</p>
+                        <div class="category-stats">
+                            <span><i class="fas fa-eye"></i> Читать историю</span>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="family">
+                        <div class="category-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Семейные проблемы</h3>
+                        <p>Прочитал о ситуации: родители не принимали вторую половинку. Это создавало огромное напряжение в отношениях. Вот как я бы это решил...</p>
+                        <div class="category-stats">
+                            <span><i class="fas fa-eye"></i> Читать историю</span>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="long-distance">
+                        <div class="category-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Отношения на расстоянии</h3>
+                        <p>Увидел историю: пара жила в разных городах и встречалась раз в месяц. Думали, что это невозможно, но нашли способы сохранить любовь. Вот мой взгляд...</p>
+                        <div class="category-stats">
+                            <span><i class="fas fa-eye"></i> Читать историю</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="discussions">
+            <div class="container">
+                <h2 class="section-title">Детальные истории из интернета и мои решения</h2>
+                <div class="discussions-list">
+                    <div class="discussion-item" onclick="showFullStory('communication')">
+                        <div class="discussion-header">
+                            <span class="discussion-category">Общение</span>
+                            <span class="discussion-time">История из интернета</span>
+                        </div>
+                        <h3 class="discussion-title">"Мы говорили, но не слышали друг друга"</h3>
+                        <p class="discussion-preview">Наткнулся на историю: пара думала, что проблема в том, что они мало общаются. Но оказалось, что они говорили слишком много, но слушали слишком мало...</p>
+                        <div class="discussion-meta">
+                            <span><i class="fas fa-user"></i> senxwl</span>
+                            <span><i class="fas fa-book"></i> Читать полностью</span>
+                            <span><i class="fas fa-lightbulb"></i> 5 решений</span>
+                        </div>
+                    </div>
+
+                    <div class="discussion-item" onclick="showFullStory('trust')">
+                        <div class="discussion-header">
+                            <span class="discussion-category">Доверие</span>
+                            <span class="discussion-time">История из интернета</span>
+                        </div>
+                        <h3 class="discussion-title">"Как научиться доверять снова"</h3>
+                        <p class="discussion-preview">Прочитал историю: после предательства человек закрылся от всех. Но однажды понял, что жить без доверия - это не жить вообще. Вот мой взгляд на решение...</p>
+                        <div class="discussion-meta">
+                            <span><i class="fas fa-user"></i> senxwl</span>
+                            <span><i class="fas fa-book"></i> Читать полностью</span>
+                            <span><i class="fas fa-lightbulb"></i> 7 решений</span>
+                        </div>
+                    </div>
+
+                    <div class="discussion-item" onclick="showFullStory('intimacy')">
+                        <div class="discussion-header">
+                            <span class="discussion-category">Близость</span>
+                            <span class="discussion-time">История из интернета</span>
+                        </div>
+                        <h3 class="discussion-title">"От соседей по комнате к влюбленным"</h3>
+                        <p class="discussion-preview">Увидел историю: пара жила вместе, но чувствовала себя одинокими. Романтика исчезла, и они не знали, как её вернуть. Вот что я бы предложил...</p>
+                        <div class="discussion-meta">
+                            <span><i class="fas fa-user"></i> senxwl</span>
+                            <span><i class="fas fa-book"></i> Читать полностью</span>
+                            <span><i class="fas fa-lightbulb"></i> 6 решений</span>
+                        </div>
+                    </div>
+
+                    <div class="discussion-item" onclick="showFullStory('jealousy')">
+                        <div class="discussion-header">
+                            <span class="discussion-category">Ревность</span>
+                            <span class="discussion-time">История из интернета</span>
+                        </div>
+                        <h3 class="discussion-title">"Когда ревность разрушает отношения"</h3>
+                        <p class="discussion-preview">Нашел историю: парень ревновал к каждому мужчине, с которым общалась его девушка. Это довело отношения до разрыва. Вот мой анализ ситуации...</p>
+                        <div class="discussion-meta">
+                            <span><i class="fas fa-user"></i> senxwl</span>
+                            <span><i class="fas fa-book"></i> Читать полностью</span>
+                            <span><i class="fas fa-lightbulb"></i> 8 решений</span>
+                        </div>
+                    </div>
+
+                    <div class="discussion-item" onclick="showFullStory('money')">
+                        <div class="discussion-header">
+                            <span class="discussion-category">Финансы</span>
+                            <span class="discussion-time">История из интернета</span>
+                        </div>
+                        <h3 class="discussion-title">"Деньги как причина развода"</h3>
+                        <p class="discussion-preview">Прочитал историю: пара постоянно ссорилась из-за денег. Один тратил, другой экономил. Это привело к разводу. Вот как можно было решить...</p>
+                        <div class="discussion-meta">
+                            <span><i class="fas fa-user"></i> senxwl</span>
+                            <span><i class="fas fa-book"></i> Читать полностью</span>
+                            <span><i class="fas fa-lightbulb"></i> 7 решений</span>
+                        </div>
+                    </div>
+
+                    <div class="discussion-item" onclick="showFullStory('boredom')">
+                        <div class="discussion-header">
+                            <span class="discussion-category">Рутина</span>
+                            <span class="discussion-time">История из интернета</span>
+                        </div>
+                        <h3 class="discussion-title">"Когда отношения стали скучными"</h3>
+                        <p class="discussion-preview">Увидел историю: пара жила как по расписанию. Работа, дом, сон. Никаких сюрпризов, никаких эмоций. Вот мой взгляд на проблему...</p>
+                        <div class="discussion-meta">
+                            <span><i class="fas fa-user"></i> senxwl</span>
+                            <span><i class="fas fa-book"></i> Читать полностью</span>
+                            <span><i class="fas fa-lightbulb"></i> 9 решений</span>
+                        </div>
+                    </div>
+
+                    <div class="discussion-item" onclick="showFullStory('goals')">
+                        <div class="discussion-header">
+                            <span class="discussion-category">Цели</span>
+                            <span class="discussion-time">История из интернета</span>
+                        </div>
+                        <h3 class="discussion-title">"Разные цели в жизни"</h3>
+                        <p class="discussion-preview">Нашел историю: один хотел детей, другой - карьеру. Один хотел переехать, другой - остаться. Вот как можно найти компромисс...</p>
+                        <div class="discussion-meta">
+                            <span><i class="fas fa-user"></i> senxwl</span>
+                            <span><i class="fas fa-book"></i> Читать полностью</span>
+                            <span><i class="fas fa-lightbulb"></i> 6 решений</span>
+                        </div>
+                    </div>
+
+                    <div class="discussion-item" onclick="showFullStory('friends')">
+                        <div class="discussion-header">
+                            <span class="discussion-category">Друзья</span>
+                            <span class="discussion-time">История из интернета</span>
+                        </div>
+                        <h3 class="discussion-title">"Когда друзья мешают отношениям"</h3>
+                        <p class="discussion-preview">Прочитал историю: девушка постоянно проводила время с подругами, игнорируя парня. Это создало напряжение. Вот мой анализ...</p>
+                        <div class="discussion-meta">
+                            <span><i class="fas fa-user"></i> senxwl</span>
+                            <span><i class="fas fa-book"></i> Читать полностью</span>
+                            <span><i class="fas fa-lightbulb"></i> 5 решений</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="inspiration">
+            <div class="container">
+                <h2 class="section-title">Мои советы и рекомендации</h2>
+                <div class="inspiration-grid">
+                    <div class="inspiration-card" onclick="showAdvice('romantic')">
+                        <div class="inspiration-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="inspiration-content">
+                            <h3>Романтические жесты</h3>
+                            <p>Мои идеи для неожиданных сюрпризов, которые я нашел в интернете</p>
+                            <div class="inspiration-link">
+                                <i class="fas fa-lightbulb"></i> Показать советы
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inspiration-card" onclick="showAdvice('family')">
+                        <div class="inspiration-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="inspiration-content">
+                            <h3>Семейные традиции</h3>
+                            <p>Как создать особенные моменты, основываясь на найденных историях</p>
+                            <div class="inspiration-link">
+                                <i class="fas fa-lightbulb"></i> Показать советы
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inspiration-card" onclick="showAdvice('communication')">
+                        <div class="inspiration-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="inspiration-content">
+                            <h3>Эффективное общение</h3>
+                            <p>Техники для лучшего понимания, которые я изучил</p>
+                            <div class="inspiration-link">
+                                <i class="fas fa-lightbulb"></i> Показать советы
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inspiration-card" onclick="showAdvice('adventures')">
+                        <div class="inspiration-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <div class="inspiration-content">
+                            <h3>Приключения вместе</h3>
+                            <p>Идеи для совместных путешествий и активностей</p>
+                            <div class="inspiration-link">
+                                <i class="fas fa-lightbulb"></i> Показать советы
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">О моем проекте</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Я создал это пространство для тех, кто хочет найти решения проблем в отношениях. Здесь я делюсь:</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Интересными историями, которые нашел в интернете</li>
+                            <li><i class="fas fa-check"></i> Своими взглядами на решение проблем</li>
+                            <li><i class="fas fa-check"></i> Практическими советами и рекомендациями</li>
+                            <li><i class="fas fa-check"></i> Новыми способами решения конфликтов</li>
+                        </ul>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">6</div>
+                            <div class="stat-label">Категорий</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Историй</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Решений</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>senxwl help</h3>
+                    <p>Место, где я делюсь решениями проблем в отношениях</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#categories">Категории</a></li>
+                        <li><a href="#about">О проекте</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Мои социальные сети</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/senxwl" target="_blank" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/senxwl_s" target="_blank" class="social-link" title="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </div>
+                    <div class="social-handles">
+                        <p><i class="fab fa-instagram"></i> @senxwl</p>
+                        <p><i class="fab fa-telegram"></i> @senxwl_s</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 senxwl help. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
